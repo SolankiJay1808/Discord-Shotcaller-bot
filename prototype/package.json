@@ -1,0 +1,25 @@
+{
+  "name": "shotcaller-phase0-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "verify-env": "tsx src/verify-env.ts",
+    "prototype": "tsx src/prototype.ts"
+  },
+  "dependencies": {
+    "@discordjs/voice": "latest",
+    "@snazzah/davey": "latest",
+    "discord.js": "latest",
+    "dotenv": "latest",
+    "prism-media": "latest",
+    "sodium-native": "latest",
+    "opusscript": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}

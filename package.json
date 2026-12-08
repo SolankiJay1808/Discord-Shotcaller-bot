@@ -1,0 +1,13 @@
+{
+  "name": "discord-shotcaller-voice-relay",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "start": "npm --prefix backend run start",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test:backend": "npm --prefix backend test",
+    "verify:phase0": "npm --prefix prototype run typecheck && npm --prefix prototype run verify-env"
+  }
+}
